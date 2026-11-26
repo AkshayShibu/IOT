@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="5">
+    <title>Document</title>
+</head>
+<body>
+    <H1>Temperature--humidity</H1>
+    <table border="5">
+    {% for id,row in data.items() %}
+    <tr><td>Temperature : {{ row.temperature }}</td>
+    <td> humidity: {{ row.humidity }}</td>
+    {% endfor %}
+    </tr>
+    </table>
+</body>
+</html>
